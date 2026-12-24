@@ -1,4 +1,4 @@
-name: Build FRIO OS README Assets
+name: Build Frio README Assets
 
 on:
   schedule:
@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Generate SVGs
+      - name: Generate Frio SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/generate_assets.py
@@ -29,5 +29,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/
-          git diff --cached --quiet || git commit -m "chore: update FRIO OS v3 telemetry assets"
+          git diff --cached --quiet || git commit -m "chore: update Frio README assets"
           git push
