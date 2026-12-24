@@ -36,7 +36,7 @@
     <line x1="0" y1="42" x2="960" y2="42" stroke="#262C37" stroke-width="1"/>
     <circle class="led" cx="28" cy="21" r="5" fill="#C8FF00"/>
     <text x="44" y="25" font-size="11" fill="#F0F3F8" class="mono">SYS.ONLINE // FRIO.OS v3.0</text>
-    <text x="932" y="25" font-size="11" fill="#7D8590" text-anchor="end" class="mono">SYNC 2026-12-24 15:41 UTC</text>
+    <text x="932" y="25" font-size="11" fill="#7D8590" text-anchor="end" class="mono">SYNC 2026-12-24 15:42 UTC</text>
     <text x="32" y="122" font-size="68" fill="#F0F3F8" class="title">FRIO</text>
     <text x="206" y="122" font-size="68" fill="#C8FF00" class="title">//</text>
     <text x="268" y="122" font-size="68" fill="#F0F3F8" class="title">OS</text>
