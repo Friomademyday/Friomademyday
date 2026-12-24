@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 148" width="300" height="148">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: ui-sans-serif, system-ui, -apple-system, sans-serif; font-weight: 800; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    .dot { animation: blink 2.0s ease-in-out infinite; }
+  </style>
+  <rect x="0.5" y="0.5" width="299" height="147" rx="10" fill="#FAF7F2" stroke="#191919" stroke-width="1"/>
+  <rect x="14" y="14" width="7" height="7" rx="1.5" fill="#0047FF" class="dot"/>
+  <text x="28" y="21" font-size="10" fill="#5C5852" class="mono">MOD-02</text>
+  <text x="286" y="21" font-size="10" fill="#0047FF" text-anchor="end" class="mono">TYPESCRIPT</text>
+  <line x1="14" y1="32" x2="286" y2="32" stroke="#191919" stroke-width="1"/>
+  <text x="14" y="62" font-size="17" fill="#121212" class="sans">Thandi</text>
+  <text x="14" y="86" font-size="11" fill="#5C5852" class="mono">Stateful persona & memory runtime</text>
+  <line x1="14" y1="112" x2="286" y2="112" stroke="#191919" stroke-width="1"/>
+  <text x="14" y="132" font-size="11" fill="#121212" class="mono">★ 0</text>
+  <text x="86" y="132" font-size="11" fill="#121212" class="mono">⑂ 0</text>
+  <text x="286" y="132" font-size="10" fill="#5C5852" text-anchor="end" class="mono">OPEN ↗</text>
+</svg>
