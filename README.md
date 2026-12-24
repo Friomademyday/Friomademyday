@@ -1,80 +1,74 @@
 <div align="center">
-  
-# I'm Frio [@friomademyday]
 
-Creativity is Bliss, Involve me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" alt="FRIO // OS Telemetry Header" width="100%">
+</picture>
 
-[![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/5Bqd3s5T) [![Telegram](https://img.shields.io/badge/Telegram-26A69A?style=for-the-badge&logo=telegram&logoColor=white)](http://t.me/Friomademyday)
-
-</div>
-
----
-
-<div align="center">
-  
-- 💻 **Focus:** Creative Coding
-- 🗣️ Build the impossible!
+`NODE: FRIOMADEMYDAY` · `MODE: CREATIVE CODING` · [DISCORD](https://discord.gg/5Bqd3s5T) · [TELEGRAM](http://t.me/Friomademyday)
 
 </div>
 
 ---
 
-<div align="center">
-  
-### 📊 Git Metrics & Analytics
+<table>
+  <tr>
+    <td width="40%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/scope-dark.svg">
+        <img src="./assets/scope-light.svg" alt="Signal Monitor" width="100%">
+      </picture>
+    </td>
+    <td width="60%" valign="top">
 
+### RUNTIME SPECIFICATION
 
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Frio&show_icons=true&theme=tokyonight&count_private=true&border_radius=10" alt="Frio's Stats" height="195px" />
-  &nbsp;&nbsp;&nbsp;&nbsp; </p>
-  <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Frio&theme=tokyonight&border_radius=10" alt="Frio's Streak" height="195px" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Frio&layout=compact&theme=tokyonight&langs_count=8&border_radius=10" alt="Frio's Top Languages" height="195px" />
-</p>
-</div>
+| BUS | ALLOCATION |
+| :--- | :--- |
+| **CORE** | C · C++ · Python · TypeScript · Go · Haskell |
+| **INTERFACES** | Node.js · Express · FastAPI · Django · React · HTML/CSS |
+| **STATE / DB** | PostgreSQL · Redis · MongoDB · MySQL · SQLite · Supabase · Firebase |
+| **BENCH / OPS** | Linux · Docker · Git · GitHub Actions · Arduino · MATLAB |
 
----
+> **DIRECTIVE:** Build the impossible. Creativity is bliss — involve me.
 
-<div align="center">
-
-## 🚀 Featured Projects
-
-<p align="center">
-  <a href="https://github.com/Friomademyday/Centrifugal-blower-design">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Friomademyday&repo=Centrifugal-blower-design&theme=tokyonight&show_owner=true&border_radius=20" />
-  </a>
-  <a href="https://github.com/Friomademyday/Be-on-every-TikTok-comment">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Friomademyday&repo=Be-on-every-TikTok-comment&theme=tokyonight&show_owner=true&border_radius=20" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Friomademyday/LUFFY-MD">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Friomademyday&repo=LUFFY-MD&theme=tokyonight&show_owner=true&border_radius=20" />
-  </a>
-</p>
-
-</div>
-
+  </td>
+</tr>
+</table>
 
 ---
 
-<div align="center">
+### ACTIVE MODULES
 
-## 🛠️ Technology Stack
+<a href="https://github.com/Friomademyday/Centrifugal-blower-design">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-blower-dark.svg">
+    <img src="./assets/card-blower-light.svg" alt="Centrifugal-blower-design" width="32%">
+  </picture>
+</a>
+<a href="https://github.com/Friomademyday/Be-on-every-TikTok-comment">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-tiktok-dark.svg">
+    <img src="./assets/card-tiktok-light.svg" alt="Be-on-every-TikTok-comment" width="32%">
+  </picture>
+</a>
+<a href="https://github.com/Friomademyday/LUFFY-MD">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-luffy-dark.svg">
+    <img src="./assets/card-luffy-light.svg" alt="LUFFY-MD" width="32%">
+  </picture>
+</a>
 
-<b>Languages</b>
+---
+
+<details>
+<summary><strong>[ + ] EXPAND TELEMETRY &amp; ACTIVITY STREAM</strong></summary>
+
 <br>
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp,c,php,go,haskell,html,css,react" />
 
-<b>Backend & Db</b>
-<br>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,mongodb,postgres,mysql,redis,sqlite,supabase,firebase" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/commits-dark.svg">
+  <img src="./assets/commits-light.svg" alt="Activity Sparkline" width="100%">
+</picture>
 
-<b>Tools & Cloud</b>
-<br>
-<img src="https://skillicons.dev/icons?i=github,heroku,docker,git,vscode,arduino,matlab,linux" />
-
-</div>
+</details>
