@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 148" width="300" height="148">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: ui-sans-serif, system-ui, -apple-system, sans-serif; font-weight: 700; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    .dot { animation: blink 2.2s ease-in-out infinite; }
+  </style>
+  <rect x="0.5" y="0.5" width="299" height="147" rx="8" fill="#111318" stroke="#2A303C" stroke-width="1"/>
+  <rect x="14" y="14" width="6" height="6" rx="1" fill="#C8FF00" class="dot"/>
+  <text x="28" y="21" font-size="10" fill="#7D8590" class="mono">MOD-03</text>
+  <text x="286" y="21" font-size="10" fill="#C8FF00" text-anchor="end" class="mono">JAVASCRIPT</text>
+  <line x1="14" y1="32" x2="286" y2="32" stroke="#2A303C" stroke-width="1"/>
+  <text x="14" y="60" font-size="16" fill="#ECEFF4" class="sans">LUFFY-MD</text>
+  <text x="14" y="84" font-size="11" fill="#7D8590" class="mono">Multi-device bot runtime</text>
+  <line x1="14" y1="112" x2="286" y2="112" stroke="#2A303C" stroke-width="1"/>
+  <text x="14" y="132" font-size="11" fill="#ECEFF4" class="mono">★ 1</text>
+  <text x="86" y="132" font-size="11" fill="#ECEFF4" class="mono">⑂ 9</text>
+  <text x="286" y="132" font-size="10" fill="#7D8590" text-anchor="end" class="mono">OPEN ↗</text>
+</svg>
